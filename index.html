@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência Criativa Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="logo" href="#">AC</a>
+    <button class="menu-toggle">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <h1>Bem-vindo à Agência Criativa Web</h1>
+    <p>Transformamos ideias em experiências digitais memoráveis.</p>
+    <img src="imagens/hero1024.jpg" alt="Banner Principal">
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Somos uma equipe multidisciplinar que acredita no poder do design e da tecnologia para criar experiências únicas.</p>
+    <img src="imagens/sobre.jpg" alt="Equipe da Agência">
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="servicos-grid">
+      <div class="servico">
+        <img src="imagens/design-grafico.jpg" alt="Design Gráfico">
+        <h3>Design Gráfico</h3>
+        <p>Criamos identidades visuais e materiais gráficos de alto impacto.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/desenvolvimento-web.jpg" alt="Desenvolvimento Web">
+        <h3>Desenvolvimento Web</h3>
+        <p>Sites modernos, responsivos e otimizados para performance e SEO.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/branding.jpg" alt="Branding">
+        <h3>Branding</h3>
+        <p>Construímos marcas memoráveis e consistentes em todas as plataformas.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/marketing.jpg" alt="Marketing Digital">
+        <h3>Marketing Digital</h3>
+        <p>Campanhas estratégicas para engajar seu público e aumentar conversões.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos">
+    <h2>Depoimentos</h2>
+    <blockquote>
+      <img src="imagens/cliente-a.jpg" alt="Cliente A">
+      "Excelente trabalho! Nossa marca nunca esteve tão bem representada." - Cliente A
+    </blockquote>
+    <blockquote>
+      <img src="imagens/cliente-b.jpg" alt="Cliente B">
+      "Profissionais competentes e criativos. Recomendo fortemente." - Cliente B
+    </blockquote>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <form onsubmit="event.preventDefault(); alert('Formulário enviado!');">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+      
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+      
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" required></textarea>
+      
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Agência Criativa Web. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.menu');
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('menu-active');
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+:root {
+  --primary-color: #7c5cff;
+  --secondary-color: #ff6b6b;
+  --bg-color: #0f1724;
+  --text-color: #e6eef8;
+  --muted-color: #94a3b8;
+  --radius: 12px;
+  --gap: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+/* Header */
+header {
+  background: #0b1220;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.menu a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--text-color);
+}
+
+/* Hero e seções */
+section {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.hero img, #sobre img, .servico img, blockquote img {
+  max-width: 100%;
+  border-radius: var(--radius);
+}
+
+/* Serviços com Grid */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--gap);
+  justify-items: center;
+}
+
+.servico {
+  background: rgba(255,255,255,0.05);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+/* Depoimentos */
+blockquote {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255,255,255,0.05);
+  padding: 1rem;
+  border-radius: var(--radius);
+  margin: 1rem auto;
+  max-width: 600px;
+}
+
+/* Formulário */
+input, textarea, button {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: var(--primary-color);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: var(--muted-color);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    background: rgba(6,10,18,0.9);
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    padding: 1rem;
+    border-radius: var(--radius);
+  }
+  .menu.menu-active {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
