@@ -8,39 +8,39 @@
 </head>
 <body>
 
-<header>
-  <div class="container">
-    <a class="logo" href="#">AC</a>
-    <button class="menu-toggle">☰</button>
+<header class="header">
+  <div class="container header__container">
+    <a class="header__logo" href="#">AC</a>
+    <button class="header__toggle">☰</button>
     <nav>
-      <ul class="menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#sobre">Sobre Nós</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#depoimentos">Depoimentos</a></li>
-        <li><a href="#contato">Contato</a></li>
+      <ul class="header__menu">
+        <li class="header__menu-item" ><a href="#home">Home</a></li>
+        <li class="header__menu-item" ><a href="#sobre">Sobre Nós</a></li>
+        <li class="header__menu-item" ><a href="#servicos">Serviços</a></li>
+        <li class="header__menu-item" ><a href="#depoimentos">Depoimentos</a></li>
+        <li class="header__menu-item" ><a href="#contato">Contato</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="home" class="hero">
+  <section id="home" class="hero section">
     <h1>Bem-vindo à Agência Criativa Web</h1>
     <p>Transformamos ideias em experiências digitais memoráveis.</p>
     <img src="imagens/hero1024.jpg" alt="Banner Principal">
   </section>
 
-  <section id="sobre">
+  <section id="sobre" class="about section">
     <h2>Sobre Nós</h2>
     <p>Somos uma equipe multidisciplinar que acredita no poder do design e da tecnologia para criar experiências únicas.</p>
     <img src="imagens/sobre.jpg" alt="Equipe da Agência">
   </section>
 
-  <section id="servicos">
+  <section id="servicos" class="services section">
     <h2>Serviços</h2>
-    <div class="servicos-grid">
-      <div class="servico">
+    <div class="services__grid">
+      <div class="services__item">
         <img src="imagens/design-grafico.jpg" alt="Design Gráfico">
         <h3>Design Gráfico</h3>
         <p>Criamos identidades visuais e materiais gráficos de alto impacto.</p>
@@ -63,21 +63,21 @@
     </div>
   </section>
 
-  <section id="depoimentos">
+  <section id="depoimentos" class="testimonials section">
     <h2>Depoimentos</h2>
-    <blockquote>
-      <img src="imagens/cliente-a.jpg" alt="Cliente A">
+    <blockquote class="testimonial">
+      <img src="imagens/cliente-a.jpg" alt="Cliente A" class="testimonial__image" >
       "Excelente trabalho! Nossa marca nunca esteve tão bem representada." - Cliente A
     </blockquote>
     <blockquote>
-      <img src="imagens/cliente-b.jpg" alt="Cliente B">
+      <img src="imagens/cliente-b.jpg" alt="Cliente B" class="testimonial__image" >
       "Profissionais competentes e criativos. Recomendo fortemente." - Cliente B
     </blockquote>
   </section>
 
-  <section id="contato">
+  <section id="contato" class="contact section">
     <h2>Contato</h2>
-    <form onsubmit="event.preventDefault(); alert('Formulário enviado!');">
+    <form class="contact__form form" onsubmit="event.preventDefault(); alert('Formulário enviado!');">
       <label for="nome">Nome:</label>
       <input type="text" id="nome" name="nome" required>
       
@@ -87,12 +87,12 @@
       <label for="mensagem">Mensagem:</label>
       <textarea id="mensagem" name="mensagem" required></textarea>
       
-      <button type="submit">Enviar</button>
+      <button  class="form__button" type="submit">Enviar</button>
     </form>
   </section>
 </main>
 
-<footer>
+<footer class="footer" >
   <p>© 2025 Agência Criativa Web. Todos os direitos reservados.</p>
 </footer>
 
