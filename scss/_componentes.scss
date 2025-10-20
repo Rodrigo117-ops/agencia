@@ -1,0 +1,106 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// ============================
+// 🌄 Componentes
+// ============================
+
+.hero, .about, .services, .testimonials, .contact {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero__title, .about__title, .services__title, .testimonials__title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero__subtitle, .about__text, .services__description {
+  color: $color-muted;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: $gap;
+}
+
+.services__item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: $radius;
+  padding: 1rem;
+  text-align: center;
+  transition: transform $transition, background $transition;
+
+  &:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  &__name {
+    margin: 0.8rem 0 0.5rem;
+    font-size: 1.2rem;
+  }
+}
+
+.testimonial {
+  background: rgba(255, 255, 255, 0.05);
+  margin: 1rem auto;
+  padding: 1.5rem;
+  border-radius: $radius;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+
+  &__image {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.contact__form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.form__label {
+  text-align: left;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.form__input,
+.form__textarea {
+  width: 100%;
+  margin-bottom: $gap / 1.5;
+  padding: 0.7rem;
+  border-radius: $radius;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: $color-text;
+  font-size: 1rem;
+
+  &:focus {
+    outline: 2px solid $color-primary;
+    background: rgba(255, 255, 255, 0.15);
+  }
+}
+
+.form__button {
+  @include button-base($color-primary);
+
+  &:hover {
+    background: $color-secondary;
+  }
+}

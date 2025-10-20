@@ -1,0 +1,29 @@
+@use 'variaveis' as *; // permite usar $radius, $transition etc.
+
+// ============================
+// ⚡ Mixins Reutilizáveis
+// ============================
+
+// Centralizar elementos com flexbox
+@mixin flex-center($direction: row, $justify: center, $align: center) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+// Botão padrão
+@mixin button-base($bg-color, $text-color: #fff) {
+  background: $bg-color;
+  color: $text-color;
+  border: none;
+  padding: 0.8rem;
+  border-radius: $radius;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background $transition;
+
+  &:hover {
+    background: darken($bg-color, 10%);
+  }
+}

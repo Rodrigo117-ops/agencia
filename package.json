@@ -1,0 +1,10 @@
+{
+  "name": "agencia-criativa-web",
+  "version": "1.0.0",
+  "devDependencies": {
+    "sass": "^1.73.0"
+  },
+  "scripts": {
+    "sass": "sass --watch scss:css"
+  }
+}

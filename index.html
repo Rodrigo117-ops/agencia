@@ -4,105 +4,118 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Agência Criativa Web</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
-<header class="header">
-  <div class="container header__container">
-    <a class="header__logo" href="#">AC</a>
-    <button class="header__toggle">☰</button>
-    <nav>
+  <!-- =========================
+       🧭 Header
+  ========================= -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">Agência Web</div>
+      <button class="header__toggle">☰</button>
       <ul class="header__menu">
-        <li class="header__menu-item" ><a href="#home">Home</a></li>
-        <li class="header__menu-item" ><a href="#sobre">Sobre Nós</a></li>
-        <li class="header__menu-item" ><a href="#servicos">Serviços</a></li>
-        <li class="header__menu-item" ><a href="#depoimentos">Depoimentos</a></li>
-        <li class="header__menu-item" ><a href="#contato">Contato</a></li>
+        <li class="header__menu-item"><a href="#hero">Home</a></li>
+        <li class="header__menu-item"><a href="#about">Sobre</a></li>
+        <li class="header__menu-item"><a href="#services">Serviços</a></li>
+        <li class="header__menu-item"><a href="#testimonials">Depoimentos</a></li>
+        <li class="header__menu-item"><a href="#contact">Contato</a></li>
       </ul>
-    </nav>
-  </div>
-</header>
+    </div>
+  </header>
 
-<main>
-  <section id="home" class="hero section">
-    <h1>Bem-vindo à Agência Criativa Web</h1>
-    <p>Transformamos ideias em experiências digitais memoráveis.</p>
-    <img src="imagens/hero1024.jpg" alt="Banner Principal">
+  <!-- =========================
+       🌄 Hero Section
+  ========================= -->
+  <section class="hero" id="hero">
+    <h1 class="hero__title">Transformamos ideias em resultados digitais</h1>
+    <p class="hero__subtitle">Web design, marketing digital e soluções criativas para sua marca crescer.</p>
   </section>
 
-  <section id="sobre" class="about section">
-    <h2>Sobre Nós</h2>
-    <p>Somos uma equipe multidisciplinar que acredita no poder do design e da tecnologia para criar experiências únicas.</p>
-    <img src="imagens/sobre.jpg" alt="Equipe da Agência">
+  <!-- =========================
+       💡 Sobre
+  ========================= -->
+  <section class="about" id="about">
+    <h2 class="about__title">Sobre Nós</h2>
+    <p class="about__text">Somos uma agência criativa especializada em criar experiências digitais únicas, combinando design, tecnologia e estratégia para transformar negócios.</p>
   </section>
 
-  <section id="servicos" class="services section">
-    <h2>Serviços</h2>
+  <!-- =========================
+       🛠️ Serviços
+  ========================= -->
+  <section class="services" id="services">
+    <h2 class="services__title">Nossos Serviços</h2>
     <div class="services__grid">
       <div class="services__item">
-        <img src="imagens/design-grafico.jpg" alt="Design Gráfico">
-        <h3>Design Gráfico</h3>
-        <p>Criamos identidades visuais e materiais gráficos de alto impacto.</p>
+        <h3 class="services__item__name">Web Design</h3>
+        <p class="services__description">Criação de sites responsivos e modernos que conectam sua marca ao público.</p>
       </div>
-      <div class="servico">
-        <img src="imagens/desenvolvimento-web.jpg" alt="Desenvolvimento Web">
-        <h3>Desenvolvimento Web</h3>
-        <p>Sites modernos, responsivos e otimizados para performance e SEO.</p>
+      <div class="services__item">
+        <h3 class="services__item__name">Marketing Digital</h3>
+        <p class="services__description">Estratégias completas de SEO, mídias sociais e anúncios online.</p>
       </div>
-      <div class="servico">
-        <img src="imagens/branding.jpg" alt="Branding">
-        <h3>Branding</h3>
-        <p>Construímos marcas memoráveis e consistentes em todas as plataformas.</p>
+      <div class="services__item">
+        <h3 class="services__item__name">Branding</h3>
+        <p class="services__description">Construção de identidade visual forte e memorável para sua empresa.</p>
       </div>
-      <div class="servico">
-        <img src="imagens/marketing.jpg" alt="Marketing Digital">
-        <h3>Marketing Digital</h3>
-        <p>Campanhas estratégicas para engajar seu público e aumentar conversões.</p>
+      <div class="services__item">
+        <h3 class="services__item__name">Desenvolvimento</h3>
+        <p class="services__description">Aplicativos e sistemas personalizados para atender às necessidades do seu negócio.</p>
       </div>
     </div>
   </section>
 
-  <section id="depoimentos" class="testimonials section">
-    <h2>Depoimentos</h2>
-    <blockquote class="testimonial">
-      <img src="imagens/cliente-a.jpg" alt="Cliente A" class="testimonial__image" >
-      "Excelente trabalho! Nossa marca nunca esteve tão bem representada." - Cliente A
-    </blockquote>
-    <blockquote>
-      <img src="imagens/cliente-b.jpg" alt="Cliente B" class="testimonial__image" >
-      "Profissionais competentes e criativos. Recomendo fortemente." - Cliente B
-    </blockquote>
+  <!-- =========================
+       💬 Depoimentos
+  ========================= -->
+  <section class="testimonials" id="testimonials">
+    <h2 class="testimonials__title">O que nossos clientes dizem</h2>
+    <div class="testimonial">
+      <img src="imagens/cliente-a.jpg" alt="Cliente 1" class="testimonial__image">
+      <p>"A equipe da Agência Web é incrível! Transformaram nossa presença digital e aumentaram nossas vendas."</p>
+    </div>
+    <div class="testimonial">
+      <img src="imagens/sobre.jpg" alt="Cliente 2" class="testimonial__image">
+      <p>"Profissionais competentes e criativos. Recomendo para qualquer empresa que queira crescer online."</p>
+    </div>
   </section>
 
-  <section id="contato" class="contact section">
-    <h2>Contato</h2>
-    <form class="contact__form form" onsubmit="event.preventDefault(); alert('Formulário enviado!');">
-      <label for="nome">Nome:</label>
-      <input type="text" id="nome" name="nome" required>
-      
-      <label for="email">E-mail:</label>
-      <input type="email" id="email" name="email" required>
-      
-      <label for="mensagem">Mensagem:</label>
-      <textarea id="mensagem" name="mensagem" required></textarea>
-      
-      <button  class="form__button" type="submit">Enviar</button>
+  <!-- =========================
+       📬 Contato
+  ========================= -->
+  <section class="contact" id="contact">
+    <h2 class="contact__title">Entre em Contato</h2>
+    <form class="contact__form">
+      <label for="name" class="form__label">Nome</label>
+      <input type="text" id="name" class="form__input" placeholder="Seu nome">
+
+      <label for="email" class="form__label">E-mail</label>
+      <input type="email" id="email" class="form__input" placeholder="seu@email.com">
+
+      <label for="message" class="form__label">Mensagem</label>
+      <textarea id="message" class="form__textarea" rows="4" placeholder="Escreva sua mensagem"></textarea>
+
+      <button type="submit" class="form__button">Enviar</button>
     </form>
   </section>
-</main>
 
-<footer class="footer" >
-  <p>© 2025 Agência Criativa Web. Todos os direitos reservados.</p>
-</footer>
+  <!-- =========================
+       ⚓ Footer
+  ========================= -->
+  <footer class="footer">
+    &copy; 2025 Agência Criativa Web. Todos os direitos reservados.
+  </footer>
 
-<script>
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.menu');
-  toggle.addEventListener('click', () => {
-    menu.classList.toggle('menu-active');
-  });
-</script>
+  <script>
+    // Toggle do menu mobile
+    const toggle = document.querySelector('.header__toggle');
+    const menu = document.querySelector('.header__menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('header__menu--active');
+    });
+  </script>
 
 </body>
 </html>

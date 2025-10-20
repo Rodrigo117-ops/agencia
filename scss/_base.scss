@@ -1,0 +1,35 @@
+@use 'variaveis' as *; // permite usar $font-base, $color-text etc. direto
+
+// ============================
+// 🌍 Base
+// ============================
+
+body {
+  margin: 0;
+  font-family: $font-base;
+  background: $color-bg;
+  color: $color-text;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 25%;
+  border-radius: $radius;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color $transition;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.container {
+  width: 90%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: $gap 0;
+}
